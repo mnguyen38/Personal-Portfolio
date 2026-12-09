@@ -1,30 +1,30 @@
 {
-  "asOf": "2026-12-07",
-  "computedAt": "2026-12-08T07:49:55.591Z",
-  "lastDayReturnPct": 11.17,
+  "asOf": "2026-12-08",
+  "computedAt": "2026-12-09T06:58:44.958Z",
+  "lastDayReturnPct": -0.07,
   "since": "2026-08-12",
-  "totalReturnPct": 1.44,
+  "totalReturnPct": -1.7,
   "trader": {
-    "name": "Trader 1",
-    "type": "micro"
+    "name": "Trader 2",
+    "type": "macro"
   },
   "traders": [
     {
-      "lastDayReturnPct": 11.17,
-      "name": "Trader 1",
-      "since": "2026-08-12",
-      "totalReturnPct": 1.44,
-      "tradingDays": 83,
-      "type": "micro"
-    },
-    {
-      "lastDayReturnPct": -0.42,
+      "lastDayReturnPct": -0.07,
       "name": "Trader 2",
       "since": "2026-08-12",
-      "totalReturnPct": -1.63,
-      "tradingDays": 83,
+      "totalReturnPct": -1.7,
+      "tradingDays": 84,
       "type": "macro"
+    },
+    {
+      "lastDayReturnPct": -10.16,
+      "name": "Trader 1",
+      "since": "2026-08-12",
+      "totalReturnPct": -8.86,
+      "tradingDays": 84,
+      "type": "micro"
     }
   ],
-  "tradingDays": 83
+  "tradingDays": 84
 }
