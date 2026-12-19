@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-17",
-  "computedAt": "2026-12-18T01:39:12.401Z",
-  "sharpe": 0.37,
+  "asOf": "2026-12-18",
+  "computedAt": "2026-12-19T01:31:25.725Z",
+  "sharpe": 0.23,
   "since": "2026-08-12",
   "trader": {
     "name": "Trader 1",
     "type": "micro"
   },
-  "tradingDays": 91
+  "tradingDays": 92
 }
